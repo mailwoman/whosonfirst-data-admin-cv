@@ -9,6 +9,19 @@
     "geom:bbox":"-25.15054,17.14572,-25.15054,17.14572",
     "geom:latitude":17.14572,
     "geom:longitude":-25.15054,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11996045",
+    "gn:asciiname":"CabodoMocha",
+    "gn:country_code":"CV",
+    "gn:dem":512,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163377,
+    "gn:latitude":17.14572,
+    "gn:longitude":-25.15054,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Cabo do Mocha",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163377: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163377"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014224,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Cabo do Mocha",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

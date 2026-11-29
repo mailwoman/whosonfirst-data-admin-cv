@@ -9,6 +9,19 @@
     "geom:bbox":"-23.12227,15.26845,-23.12227,15.26845",
     "geom:latitude":15.26845,
     "geom:longitude":-23.12227,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7669150",
+    "gn:asciiname":"Poi",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13316185,
+    "gn:latitude":15.26845,
+    "gn:longitude":-23.12227,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Poi",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670335 (Maio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13316185: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13316185"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014621,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Poi",
     "wof:parent_id":85670335,
     "wof:placetype":"locality",

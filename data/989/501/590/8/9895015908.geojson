@@ -9,6 +9,19 @@
     "geom:bbox":"-24.45451,14.91657,-24.45451,14.91657",
     "geom:latitude":14.91657,
     "geom:longitude":-24.45451,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11429194",
+    "gn:asciiname":"CercoGrande",
+    "gn:country_code":"CV",
+    "gn:dem":891,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13490917,
+    "gn:latitude":14.91657,
+    "gn:longitude":-24.45451,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Cerco Grande",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490917"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015908,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Cerco Grande",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

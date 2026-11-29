@@ -9,7 +9,20 @@
     "geom:bbox":"-23.47591,14.95434,-23.47591,14.95434",
     "geom:latitude":14.95434,
     "geom:longitude":-23.47591,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"11996057",
+    "gn:asciiname":"Sao Tome",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13403423,
+    "gn:latitude":14.95434,
+    "gn:longitude":-23.47591,
+    "gn:modification_date":"2026-06-12",
+    "gn:name":"S\u00e3o Tome",
     "gn:population":200,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670331 (Praia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13403423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13403423"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015701,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"S\u00e3o Tome",
     "wof:parent_id":85670331,
     "wof:placetype":"locality",

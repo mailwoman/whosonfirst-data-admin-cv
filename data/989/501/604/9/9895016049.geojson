@@ -9,7 +9,20 @@
     "geom:bbox":"-22.9208,16.61199,-22.9208,16.61199",
     "geom:latitude":16.61199,
     "geom:longitude":-22.9208,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"11996036",
+    "gn:asciiname":"Vila Verde",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645898,
+    "gn:latitude":16.61199,
+    "gn:longitude":-22.9208,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Vila Verde",
     "gn:population":115,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670341 (Sal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645898: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645898"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016049,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Vila Verde",
     "wof:parent_id":85670341,
     "wof:placetype":"locality",

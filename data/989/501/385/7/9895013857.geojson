@@ -9,6 +9,19 @@
     "geom:bbox":"-25.09878,17.08261,-25.09878,17.08261",
     "geom:latitude":17.08261,
     "geom:longitude":-25.09878,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"LomboLargo",
+    "gn:country_code":"CV",
+    "gn:dem":639,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162647,
+    "gn:latitude":17.08261,
+    "gn:longitude":-25.09878,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Lombo Largo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162647: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162647"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013857,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lombo Largo",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

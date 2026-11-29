@@ -9,6 +9,19 @@
     "geom:bbox":"-25.12879,17.07789,-25.12879,17.07789",
     "geom:latitude":17.07789,
     "geom:longitude":-25.12879,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"ChadeEstrela",
+    "gn:country_code":"CV",
+    "gn:dem":875,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162756,
+    "gn:latitude":17.07789,
+    "gn:longitude":-25.12879,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ch\u00e3 de Estr\u00eala",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162756: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162756"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013906,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 de Estr\u00eala",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

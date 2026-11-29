@@ -9,7 +9,20 @@
     "geom:bbox":"-24.46825,14.95081,-24.46825,14.95081",
     "geom:latitude":14.95081,
     "geom:longitude":-24.46825,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996051",
+    "gn:asciiname":"Dinis Eanes",
+    "gn:country_code":"CV",
+    "gn:dem":742,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13491020,
+    "gn:latitude":14.95081,
+    "gn:longitude":-24.46825,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Dinis Eanes",
     "gn:population":2,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13491020: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13491020"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015965,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Dinis Eanes",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"-25.05073,17.11785,-25.05073,17.11785",
     "geom:latitude":17.11785,
     "geom:longitude":-25.05073,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11996043",
+    "gn:asciiname":"Cha de Fazenda",
+    "gn:country_code":"CV",
+    "gn:dem":802,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162563,
+    "gn:latitude":17.11785,
+    "gn:longitude":-25.05073,
+    "gn:modification_date":"2026-06-28",
+    "gn:name":"Ch\u00e3 de Fazenda",
     "gn:population":93,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670369 (Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162563"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895013816,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 de Fazenda",
     "wof:parent_id":85670369,
     "wof:placetype":"locality",

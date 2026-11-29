@@ -9,6 +9,19 @@
     "geom:bbox":"-22.67882,16.13474,-22.67882,16.13474",
     "geom:latitude":16.13474,
     "geom:longitude":-22.67882,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996049",
+    "gn:asciiname":"Figura",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13257850,
+    "gn:latitude":16.13474,
+    "gn:longitude":-22.67882,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Figura",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670339 (Boa Vista), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13257850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13257850"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090123,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Figura",
     "wof:parent_id":85670339,
     "wof:placetype":"locality",

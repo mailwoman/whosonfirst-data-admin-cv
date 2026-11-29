@@ -9,7 +9,20 @@
     "geom:bbox":"-25.05666,17.16472,-25.05666,17.16472",
     "geom:latitude":17.16472,
     "geom:longitude":-25.05666,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"Pinhao",
+    "gn:country_code":"CV",
+    "gn:dem":518,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645996,
+    "gn:latitude":17.16472,
+    "gn:longitude":-25.05666,
+    "gn:modification_date":"2026-06-19",
+    "gn:name":"Pinh\u00e3o",
     "gn:population":551,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645996: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645996"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016055,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Pinh\u00e3o",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

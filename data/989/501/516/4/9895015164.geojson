@@ -9,6 +9,19 @@
     "geom:bbox":"-23.64756,15.0878,-23.64756,15.0878",
     "geom:latitude":15.0878,
     "geom:longitude":-23.64756,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"11996044",
+    "gn:asciiname":"CruzdosPicos",
+    "gn:country_code":"CV",
+    "gn:dem":360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398591,
+    "gn:latitude":15.0878,
+    "gn:longitude":-23.64756,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Cruz dos Picos",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398591"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015164,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Cruz dos Picos",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",

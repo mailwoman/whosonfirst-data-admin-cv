@@ -9,6 +9,19 @@
     "geom:bbox":"-25.19345,17.0161,-25.19345,17.0161",
     "geom:latitude":17.0161,
     "geom:longitude":-25.19345,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"MatodeBaixo",
+    "gn:country_code":"CV",
+    "gn:dem":609,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163282,
+    "gn:latitude":17.0161,
+    "gn:longitude":-25.19345,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Mato de Baixo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163282: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163282"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014179,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Mato de Baixo",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

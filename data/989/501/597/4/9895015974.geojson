@@ -9,7 +9,20 @@
     "geom:bbox":"-24.36816,14.96678,-24.36816,14.96678",
     "geom:latitude":14.96678,
     "geom:longitude":-24.36816,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996040",
+    "gn:asciiname":"Portela",
+    "gn:country_code":"CV",
+    "gn:dem":2467,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13492228,
+    "gn:latitude":14.96678,
+    "gn:longitude":-24.36816,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Portela",
     "gn:population":283,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670287 (Mosteiros), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13492228: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13492228"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015974,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Portela",
     "wof:parent_id":85670287,
     "wof:placetype":"locality",

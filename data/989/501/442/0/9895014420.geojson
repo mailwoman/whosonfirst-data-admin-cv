@@ -9,7 +9,20 @@
     "geom:bbox":"-24.30374,16.5973,-24.30374,16.5973",
     "geom:latitude":16.5973,
     "geom:longitude":-24.30374,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"11996039",
+    "gn:asciiname":"Luis Afonso",
+    "gn:country_code":"CV",
+    "gn:dem":317,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13253972,
+    "gn:latitude":16.5973,
+    "gn:longitude":-24.30374,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Luis Afonso",
     "gn:population":2,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670347 (Ribeira Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253972: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253972"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895014420,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Luis Afonso",
     "wof:parent_id":85670347,
     "wof:placetype":"locality",

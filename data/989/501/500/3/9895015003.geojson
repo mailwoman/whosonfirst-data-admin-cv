@@ -9,7 +9,20 @@
     "geom:bbox":"-23.61363,15.14556,-23.61363,15.14556",
     "geom:latitude":15.14556,
     "geom:longitude":-23.61363,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11996053",
+    "gn:asciiname":"Empena Dor",
+    "gn:country_code":"CV",
+    "gn:dem":207,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13319452,
+    "gn:latitude":15.14556,
+    "gn:longitude":-23.61363,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Empena Dor",
     "gn:population":62,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670305 (S\u00e3o Miguel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319452: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319452"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015003,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Empena Dor",
     "wof:parent_id":85670305,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-23.67281,15.02687,-23.67281,15.02687",
     "geom:latitude":15.02687,
     "geom:longitude":-23.67281,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"11996059",
+    "gn:asciiname":"MosquitoGrande",
+    "gn:country_code":"CV",
+    "gn:dem":882,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13458910,
+    "gn:latitude":15.02687,
+    "gn:longitude":-23.67281,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Mosquito Grande",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13458910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13458910"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015749,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Mosquito Grande",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",

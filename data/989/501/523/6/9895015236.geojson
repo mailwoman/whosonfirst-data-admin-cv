@@ -9,6 +9,19 @@
     "geom:bbox":"-23.56231,15.00411,-23.56231,15.00411",
     "geom:latitude":15.00411,
     "geom:longitude":-23.56231,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11468611",
+    "gn:asciiname":"OlhodeAgua",
+    "gn:country_code":"CV",
+    "gn:dem":355,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398685,
+    "gn:latitude":15.00411,
+    "gn:longitude":-23.56231,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Olho de \u00c1gua",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670321 (S\u00e3o Domingos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398685: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398685"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015236,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Olho de \u00c1gua",
     "wof:parent_id":85670321,
     "wof:placetype":"locality",

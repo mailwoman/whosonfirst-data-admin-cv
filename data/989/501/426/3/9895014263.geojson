@@ -9,6 +9,19 @@
     "geom:bbox":"-25.20713,16.99026,-25.20713,16.99026",
     "geom:latitude":16.99026,
     "geom:longitude":-25.20713,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"CovadadeGuilherme",
+    "gn:country_code":"CV",
+    "gn:dem":589,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13215932,
+    "gn:latitude":16.99026,
+    "gn:longitude":-25.20713,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Covada de Guilherme",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13215932: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13215932"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014263,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Covada de Guilherme",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

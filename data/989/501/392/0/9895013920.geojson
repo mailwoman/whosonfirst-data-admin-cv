@@ -9,7 +9,20 @@
     "geom:bbox":"-25.10224,17.13553,-25.10224,17.13553",
     "geom:latitude":17.13553,
     "geom:longitude":-25.10224,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"Goncalinho",
+    "gn:country_code":"CV",
+    "gn:dem":818,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162782,
+    "gn:latitude":17.13553,
+    "gn:longitude":-25.10224,
+    "gn:modification_date":"2026-06-28",
+    "gn:name":"Gon\u00e7alinho",
     "gn:population":26,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162782"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895013920,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Gon\u00e7alinho",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

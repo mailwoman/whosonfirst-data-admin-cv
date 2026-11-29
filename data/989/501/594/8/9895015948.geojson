@@ -9,6 +9,19 @@
     "geom:bbox":"-24.47798,14.88187,-24.47798,14.88187",
     "geom:latitude":14.88187,
     "geom:longitude":-24.47798,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11429194",
+    "gn:asciiname":"Capela",
+    "gn:country_code":"CV",
+    "gn:dem":287,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13490989,
+    "gn:latitude":14.88187,
+    "gn:longitude":-24.47798,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Capela",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490989"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015948,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Capela",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

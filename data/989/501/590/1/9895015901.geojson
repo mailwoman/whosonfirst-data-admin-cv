@@ -9,7 +9,20 @@
     "geom:bbox":"-24.42466,14.93479,-24.42466,14.93479",
     "geom:latitude":14.93479,
     "geom:longitude":-24.42466,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11429194",
+    "gn:asciiname":"Morro Bento Lopes",
+    "gn:country_code":"CV",
+    "gn:dem":2048,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13490890,
+    "gn:latitude":14.93479,
+    "gn:longitude":-24.42466,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Morro Bento Lopes",
     "gn:population":10,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490890: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490890"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015901,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Morro Bento Lopes",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

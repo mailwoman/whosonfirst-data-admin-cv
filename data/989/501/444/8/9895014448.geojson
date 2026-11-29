@@ -9,7 +9,20 @@
     "geom:bbox":"-22.92947,16.6343,-22.92947,16.6343",
     "geom:latitude":16.6343,
     "geom:longitude":-22.92947,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"11996036",
+    "gn:asciiname":"Algodoeiro",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13255774,
+    "gn:latitude":16.6343,
+    "gn:longitude":-22.92947,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Algodoeiro",
     "gn:population":63,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670341 (Sal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13255774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13255774"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895014448,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Algodoeiro",
     "wof:parent_id":85670341,
     "wof:placetype":"locality",

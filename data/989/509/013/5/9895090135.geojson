@@ -9,6 +9,19 @@
     "geom:bbox":"-23.63192,15.22206,-23.63192,15.22206",
     "geom:latitude":15.22206,
     "geom:longitude":-23.63192,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11996056",
+    "gn:asciiname":"JoaoGoncalo",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13318951,
+    "gn:latitude":15.22206,
+    "gn:longitude":-23.63192,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Jo\u00e3o Gon\u00e7alo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670305 (S\u00e3o Miguel), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13318951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13318951"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090135,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Jo\u00e3o Gon\u00e7alo",
     "wof:parent_id":85670305,
     "wof:placetype":"locality",

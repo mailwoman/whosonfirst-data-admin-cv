@@ -9,6 +9,19 @@
     "geom:bbox":"-23.51192,14.9491,-23.51192,14.9491",
     "geom:latitude":14.9491,
     "geom:longitude":-23.51192,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"11996057",
+    "gn:asciiname":"SaoFilipedeBaixo",
+    "gn:country_code":"CV",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13403392,
+    "gn:latitude":14.9491,
+    "gn:longitude":-23.51192,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"S\u00e3o Filipe de Baixo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670331 (Praia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13403392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13403392"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015688,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"S\u00e3o Filipe de Baixo",
     "wof:parent_id":85670331,
     "wof:placetype":"locality",

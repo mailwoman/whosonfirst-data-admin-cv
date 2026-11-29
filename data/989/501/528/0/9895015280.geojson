@@ -9,7 +9,20 @@
     "geom:bbox":"-23.68008,15.10164,-23.68008,15.10164",
     "geom:latitude":15.10164,
     "geom:longitude":-23.68008,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11996052",
+    "gn:asciiname":"Achada Gomes",
+    "gn:country_code":"CV",
+    "gn:dem":311,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398749,
+    "gn:latitude":15.10164,
+    "gn:longitude":-23.68008,
+    "gn:modification_date":"2026-06-15",
+    "gn:name":"Achada Gomes",
     "gn:population":582,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398749"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015280,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Achada Gomes",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",

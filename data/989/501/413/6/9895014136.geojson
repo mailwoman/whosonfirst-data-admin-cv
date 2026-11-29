@@ -9,6 +9,19 @@
     "geom:bbox":"-25.05572,17.15223,-25.05572,17.15223",
     "geom:latitude":17.15223,
     "geom:longitude":-25.05572,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"ChadeIlheuPalha",
+    "gn:country_code":"CV",
+    "gn:dem":548,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163212,
+    "gn:latitude":17.15223,
+    "gn:longitude":-25.05572,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ch\u00e3 de Ilh\u00e9u Palha",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163212: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163212"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014136,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 de Ilh\u00e9u Palha",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

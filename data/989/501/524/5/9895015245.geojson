@@ -9,6 +9,19 @@
     "geom:bbox":"-23.64998,15.00466,-23.64998,15.00466",
     "geom:latitude":15.00466,
     "geom:longitude":-23.64998,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"11996059",
+    "gn:asciiname":"MatoSanches",
+    "gn:country_code":"CV",
+    "gn:dem":534,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398703,
+    "gn:latitude":15.00466,
+    "gn:longitude":-23.64998,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Mato Sanches",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398703"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015245,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Mato Sanches",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

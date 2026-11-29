@@ -9,6 +9,19 @@
     "geom:bbox":"-24.99446,16.90163,-24.99446,16.90163",
     "geom:latitude":16.90163,
     "geom:longitude":-24.99446,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"11996047",
+    "gn:asciiname":"BairrodeSantaFilomena",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13233340,
+    "gn:latitude":16.90163,
+    "gn:longitude":-24.99446,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Bairro de Santa Filomena",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670355 (S\u00e3o Vicente), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13233340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13233340"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014327,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Bairro de Santa Filomena",
     "wof:parent_id":85670355,
     "wof:placetype":"locality",

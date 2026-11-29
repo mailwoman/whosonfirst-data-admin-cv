@@ -9,6 +9,19 @@
     "geom:bbox":"-24.99132,16.82384,-24.99132,16.82384",
     "geom:latitude":16.82384,
     "geom:longitude":-24.99132,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"11996047",
+    "gn:asciiname":"CasadoJoni",
+    "gn:country_code":"CV",
+    "gn:dem":292,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13233819,
+    "gn:latitude":16.82384,
+    "gn:longitude":-24.99132,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Casa do Joni",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670355 (S\u00e3o Vicente), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13233819: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13233819"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014343,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Casa do Joni",
     "wof:parent_id":85670355,
     "wof:placetype":"locality",

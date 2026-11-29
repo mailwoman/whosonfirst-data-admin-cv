@@ -9,6 +9,19 @@
     "geom:bbox":"-23.44236,15.00275,-23.44236,15.00275",
     "geom:latitude":15.00275,
     "geom:longitude":-23.44236,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11996046",
+    "gn:asciiname":"PortoLobo",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13398864,
+    "gn:latitude":15.00275,
+    "gn:longitude":-23.44236,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Porto Lobo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670321 (S\u00e3o Domingos), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398864: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398864"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090150,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Porto Lobo",
     "wof:parent_id":85670321,
     "wof:placetype":"locality",

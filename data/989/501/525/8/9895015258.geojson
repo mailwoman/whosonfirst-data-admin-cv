@@ -9,7 +9,20 @@
     "geom:bbox":"-23.55448,15.11805,-23.55448,15.11805",
     "geom:latitude":15.11805,
     "geom:longitude":-23.55448,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11996053",
+    "gn:asciiname":"Fonte Machado",
+    "gn:country_code":"CV",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398721,
+    "gn:latitude":15.11805,
+    "gn:longitude":-23.55448,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Fonte Machado",
     "gn:population":66,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670311 (Santa Cruz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398721: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398721"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015258,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Fonte Machado",
     "wof:parent_id":85670311,
     "wof:placetype":"locality",

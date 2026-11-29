@@ -9,6 +9,19 @@
     "geom:bbox":"-22.81437,16.05662,-22.81437,16.05662",
     "geom:latitude":16.05662,
     "geom:longitude":-22.81437,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996041",
+    "gn:asciiname":"Romano",
+    "gn:country_code":"CV",
+    "gn:dem":351,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13293278,
+    "gn:latitude":16.05662,
+    "gn:longitude":-22.81437,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Romano",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670339 (Boa Vista), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13293278: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13293278"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014509,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Romano",
     "wof:parent_id":85670339,
     "wof:placetype":"locality",

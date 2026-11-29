@@ -9,6 +9,19 @@
     "geom:bbox":"-24.4355,14.90817,-24.4355,14.90817",
     "geom:latitude":14.90817,
     "geom:longitude":-24.4355,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11429194",
+    "gn:asciiname":"MariaChaves",
+    "gn:country_code":"CV",
+    "gn:dem":1009,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13490983,
+    "gn:latitude":14.90817,
+    "gn:longitude":-24.4355,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Maria Chaves",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490983: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490983"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015944,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Maria Chaves",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

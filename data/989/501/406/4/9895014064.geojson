@@ -9,6 +9,19 @@
     "geom:bbox":"-25.0946,17.17188,-25.0946,17.17188",
     "geom:latitude":17.17188,
     "geom:longitude":-25.0946,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"Forrador",
+    "gn:country_code":"CV",
+    "gn:dem":289,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163054,
+    "gn:latitude":17.17188,
+    "gn:longitude":-25.0946,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Forrador",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163054"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014064,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Forrador",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

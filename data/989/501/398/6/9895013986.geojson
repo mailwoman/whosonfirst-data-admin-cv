@@ -9,6 +9,19 @@
     "geom:bbox":"-25.00587,17.08977,-25.00587,17.08977",
     "geom:latitude":17.08977,
     "geom:longitude":-25.00587,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11996043",
+    "gn:asciiname":"Elborto",
+    "gn:country_code":"CV",
+    "gn:dem":389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162903,
+    "gn:latitude":17.08977,
+    "gn:longitude":-25.00587,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Elborto",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162903: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162903"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013986,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Elborto",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-25.09105,17.19922,-25.09105,17.19922",
     "geom:latitude":17.19922,
     "geom:longitude":-25.09105,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11996038",
+    "gn:asciiname":"Cha",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13457018,
+    "gn:latitude":17.19922,
+    "gn:longitude":-25.09105,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Ch\u00e3",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13457018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13457018"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090156,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

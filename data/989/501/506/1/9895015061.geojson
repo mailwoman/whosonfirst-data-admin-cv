@@ -9,6 +9,19 @@
     "geom:bbox":"-23.72215,15.02072,-23.72215,15.02072",
     "geom:latitude":15.02072,
     "geom:longitude":-23.72215,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11996052",
+    "gn:asciiname":"RibeiraoPorco",
+    "gn:country_code":"CV",
+    "gn:dem":390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13371655,
+    "gn:latitude":15.02072,
+    "gn:longitude":-23.72215,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Ribeir\u00e3o Porco",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13371655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13371655"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015061,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ribeir\u00e3o Porco",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",

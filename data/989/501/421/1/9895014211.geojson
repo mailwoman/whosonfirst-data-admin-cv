@@ -9,6 +9,19 @@
     "geom:bbox":"-25.21046,17.117,-25.21046,17.117",
     "geom:latitude":17.117,
     "geom:longitude":-25.21046,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11996045",
+    "gn:asciiname":"ChaArredondada",
+    "gn:country_code":"CV",
+    "gn:dem":810,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163346,
+    "gn:latitude":17.117,
+    "gn:longitude":-25.21046,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ch\u00e3 Arredondada",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163346: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163346"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014211,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 Arredondada",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

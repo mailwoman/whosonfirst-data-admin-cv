@@ -9,6 +9,19 @@
     "geom:bbox":"-24.38119,14.91082,-24.38119,14.91082",
     "geom:latitude":14.91082,
     "geom:longitude":-24.38119,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11429194",
+    "gn:asciiname":"Suspensorio",
+    "gn:country_code":"CV",
+    "gn:dem":2092,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13490867,
+    "gn:latitude":14.91082,
+    "gn:longitude":-24.38119,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Suspens\u00f3rio",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670293 (Santa Catarina do Fogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490867"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015888,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Suspens\u00f3rio",
     "wof:parent_id":85670293,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"-23.63552,14.98738,-23.63552,14.98738",
     "geom:latitude":14.98738,
     "geom:longitude":-23.63552,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"11996059",
+    "gn:asciiname":"Ponta Achada",
+    "gn:country_code":"CV",
+    "gn:dem":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13459442,
+    "gn:latitude":14.98738,
+    "gn:longitude":-23.63552,
+    "gn:modification_date":"2026-06-15",
+    "gn:name":"Ponta Achada",
     "gn:population":237,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13459442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13459442"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015779,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ponta Achada",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

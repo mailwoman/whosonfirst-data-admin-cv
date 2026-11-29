@@ -9,6 +9,19 @@
     "geom:bbox":"-24.34803,16.54686,-24.34803,16.54686",
     "geom:latitude":16.54686,
     "geom:longitude":-24.34803,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"11996048",
+    "gn:asciiname":"ChadeCagadim",
+    "gn:country_code":"CV",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253818,
+    "gn:latitude":16.54686,
+    "gn:longitude":-24.34803,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Ch\u00e3 de Cagadim",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670351 (Tarrafal de S\u00e3o Nicolau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253818: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253818"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014374,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 de Cagadim",
     "wof:parent_id":85670351,
     "wof:placetype":"locality",

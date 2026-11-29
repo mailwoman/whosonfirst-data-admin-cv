@@ -9,7 +9,21 @@
     "geom:bbox":"-22.93459,16.67805,-22.93459,16.67805",
     "geom:latitude":16.67805,
     "geom:longitude":-22.93459,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"11996036",
+    "gn:asciiname":"Murdeira",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:elevation":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557683,
+    "gn:latitude":16.67805,
+    "gn:longitude":-22.93459,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Murdeira",
     "gn:population":427,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF region 85670341 (Sal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557683"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +73,7 @@
         }
     ],
     "wof:id":9895013725,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Murdeira",
     "wof:parent_id":85670341,
     "wof:placetype":"locality",

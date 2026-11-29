@@ -9,7 +9,20 @@
     "geom:bbox":"-24.48374,14.96034,-24.48374,14.96034",
     "geom:latitude":14.96034,
     "geom:longitude":-24.48374,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996051",
+    "gn:asciiname":"Monte Tabor",
+    "gn:country_code":"CV",
+    "gn:dem":442,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645786,
+    "gn:latitude":14.96034,
+    "gn:longitude":-24.48374,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Monte Tabor",
     "gn:population":170,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645786: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645786"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016030,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Monte Tabor",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

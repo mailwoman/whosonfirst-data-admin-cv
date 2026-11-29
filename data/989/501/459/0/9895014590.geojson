@@ -9,6 +9,19 @@
     "geom:bbox":"-23.13356,15.17278,-23.13356,15.17278",
     "geom:latitude":15.17278,
     "geom:longitude":-23.13356,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7669150",
+    "gn:asciiname":"Recanto",
+    "gn:country_code":"CV",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13307028,
+    "gn:latitude":15.17278,
+    "gn:longitude":-23.13356,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Recanto",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670335 (Maio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13307028: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13307028"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014590,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Recanto",
     "wof:parent_id":85670335,
     "wof:placetype":"locality",

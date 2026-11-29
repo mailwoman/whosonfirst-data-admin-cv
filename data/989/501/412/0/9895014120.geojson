@@ -9,6 +9,19 @@
     "geom:bbox":"-25.0385,17.16796,-25.0385,17.16796",
     "geom:latitude":17.16796,
     "geom:longitude":-25.0385,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"LombodeSanto",
+    "gn:country_code":"CV",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163187,
+    "gn:latitude":17.16796,
+    "gn:longitude":-25.0385,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Lombo de Santo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163187: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163187"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014120,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lombo de Santo",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

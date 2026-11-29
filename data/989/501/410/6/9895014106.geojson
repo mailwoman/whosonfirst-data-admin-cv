@@ -9,6 +9,19 @@
     "geom:bbox":"-25.20008,17.08896,-25.20008,17.08896",
     "geom:latitude":17.08896,
     "geom:longitude":-25.20008,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996042",
+    "gn:asciiname":"LombodeCavoucodePadre",
+    "gn:country_code":"CV",
+    "gn:dem":1209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163148,
+    "gn:latitude":17.08896,
+    "gn:longitude":-25.20008,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Lombo de Cavouco de Padre",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163148: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163148"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014106,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lombo de Cavouco de Padre",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

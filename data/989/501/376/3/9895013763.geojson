@@ -9,6 +9,19 @@
     "geom:bbox":"-25.25085,17.09287,-25.25085,17.09287",
     "geom:latitude":17.09287,
     "geom:longitude":-25.25085,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996042",
+    "gn:asciiname":"MorroVermelho",
+    "gn:country_code":"CV",
+    "gn:dem":696,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13137472,
+    "gn:latitude":17.09287,
+    "gn:longitude":-25.25085,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Morro Vermelho",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13137472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13137472"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013763,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Morro Vermelho",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

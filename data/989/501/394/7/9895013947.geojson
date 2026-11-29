@@ -9,6 +9,19 @@
     "geom:bbox":"-25.09112,17.12503,-25.09112,17.12503",
     "geom:latitude":17.12503,
     "geom:longitude":-25.09112,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"MatinhodeJoaoAfonso",
+    "gn:country_code":"CV",
+    "gn:dem":1059,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162833,
+    "gn:latitude":17.12503,
+    "gn:longitude":-25.09112,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Matinho de Jo\u00e3o Afonso",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162833: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162833"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013947,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Matinho de Jo\u00e3o Afonso",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

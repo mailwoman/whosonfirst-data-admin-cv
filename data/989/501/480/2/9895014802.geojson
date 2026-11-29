@@ -9,6 +9,19 @@
     "geom:bbox":"-23.68147,15.19452,-23.68147,15.19452",
     "geom:latitude":15.19452,
     "geom:longitude":-23.68147,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11996056",
+    "gn:asciiname":"RenqueTapum",
+    "gn:country_code":"CV",
+    "gn:dem":360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13319174,
+    "gn:latitude":15.19452,
+    "gn:longitude":-23.68147,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Renque Tapum",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319174"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014802,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Renque Tapum",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

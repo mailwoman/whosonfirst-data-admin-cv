@@ -9,6 +9,19 @@
     "geom:bbox":"-23.57206,14.93518,-23.57206,14.93518",
     "geom:latitude":14.93518,
     "geom:longitude":-23.57206,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"11996058",
+    "gn:asciiname":"Choupana",
+    "gn:country_code":"CV",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13403369,
+    "gn:latitude":14.93518,
+    "gn:longitude":-23.57206,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Choupana",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13403369: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13403369"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015680,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Choupana",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

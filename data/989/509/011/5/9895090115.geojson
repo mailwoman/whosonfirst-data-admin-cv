@@ -9,6 +9,19 @@
     "geom:bbox":"-25.22895,16.91302,-25.22895,16.91302",
     "geom:latitude":16.91302,
     "geom:longitude":-25.22895,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"Canjana",
+    "gn:country_code":"CV",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13216038,
+    "gn:latitude":16.91302,
+    "gn:longitude":-25.22895,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Canjana",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13216038: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13216038"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090115,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Canjana",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

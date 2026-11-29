@@ -9,6 +9,19 @@
     "geom:bbox":"-25.27302,16.96899,-25.27302,16.96899",
     "geom:latitude":16.96899,
     "geom:longitude":-25.27302,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"ChaEscudela",
+    "gn:country_code":"CV",
+    "gn:dem":1228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13139298,
+    "gn:latitude":16.96899,
+    "gn:longitude":-25.27302,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Ch\u00e3 Escudela",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13139298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13139298"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013792,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 Escudela",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

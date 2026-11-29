@@ -9,6 +9,19 @@
     "geom:bbox":"-23.52573,14.90692,-23.52573,14.90692",
     "geom:latitude":14.90692,
     "geom:longitude":-23.52573,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"11996057",
+    "gn:asciiname":"AchadadeBaixo",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13403286,
+    "gn:latitude":14.90692,
+    "gn:longitude":-23.52573,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Achada de Baixo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670331 (Praia), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13403286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13403286"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090154,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Achada de Baixo",
     "wof:parent_id":85670331,
     "wof:placetype":"locality",

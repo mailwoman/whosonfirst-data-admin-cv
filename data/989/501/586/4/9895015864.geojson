@@ -9,7 +9,20 @@
     "geom:bbox":"-24.45656,14.95917,-24.45656,14.95917",
     "geom:latitude":14.95917,
     "geom:longitude":-24.45656,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996051",
+    "gn:asciiname":"Curral Grande",
+    "gn:country_code":"CV",
+    "gn:dem":1029,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13490805,
+    "gn:latitude":14.95917,
+    "gn:longitude":-24.45656,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Curral Grande",
     "gn:population":338,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490805: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490805"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015864,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Curral Grande",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

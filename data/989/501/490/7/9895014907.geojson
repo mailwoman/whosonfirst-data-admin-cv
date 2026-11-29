@@ -9,7 +9,20 @@
     "geom:bbox":"-23.62771,15.15781,-23.62771,15.15781",
     "geom:latitude":15.15781,
     "geom:longitude":-23.62771,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11996056",
+    "gn:asciiname":"Pedra Barro",
+    "gn:country_code":"CV",
+    "gn:dem":282,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13319310,
+    "gn:latitude":15.15781,
+    "gn:longitude":-23.62771,
+    "gn:modification_date":"2026-06-15",
+    "gn:name":"Pedra Barro",
     "gn:population":230,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670305 (S\u00e3o Miguel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319310: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319310"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895014907,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Pedra Barro",
     "wof:parent_id":85670305,
     "wof:placetype":"locality",

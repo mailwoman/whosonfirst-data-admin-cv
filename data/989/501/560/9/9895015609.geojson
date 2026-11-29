@@ -9,6 +9,19 @@
     "geom:bbox":"-23.54728,15.11608,-23.54728,15.11608",
     "geom:latitude":15.11608,
     "geom:longitude":-23.54728,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11996053",
+    "gn:asciiname":"Tamareira",
+    "gn:country_code":"CV",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13399172,
+    "gn:latitude":15.11608,
+    "gn:longitude":-23.54728,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Tamareira",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670311 (Santa Cruz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13399172: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13399172"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015609,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Tamareira",
     "wof:parent_id":85670311,
     "wof:placetype":"locality",

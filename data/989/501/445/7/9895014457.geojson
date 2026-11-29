@@ -9,6 +9,19 @@
     "geom:bbox":"-22.89276,16.68547,-22.89276,16.68547",
     "geom:latitude":16.68547,
     "geom:longitude":-22.89276,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"11996036",
+    "gn:asciiname":"Lavrador",
+    "gn:country_code":"CV",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13255798,
+    "gn:latitude":16.68547,
+    "gn:longitude":-22.89276,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Lavrador",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670341 (Sal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13255798: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13255798"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014457,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lavrador",
     "wof:parent_id":85670341,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-24.3526,16.55768,-24.3526,16.55768",
     "geom:latitude":16.55768,
     "geom:longitude":-24.3526,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"11996048",
+    "gn:asciiname":"ChadeEspanaderim",
+    "gn:country_code":"CV",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253850,
+    "gn:latitude":16.55768,
+    "gn:longitude":-24.3526,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Ch\u00e3 de Espanaderim",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670351 (Tarrafal de S\u00e3o Nicolau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253850"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014386,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 de Espanaderim",
     "wof:parent_id":85670351,
     "wof:placetype":"locality",

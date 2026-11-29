@@ -9,6 +9,19 @@
     "geom:bbox":"-23.70784,15.16296,-23.70784,15.16296",
     "geom:latitude":15.16296,
     "geom:longitude":-23.70784,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11996052",
+    "gn:asciiname":"PassodeVaca",
+    "gn:country_code":"CV",
+    "gn:dem":607,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13319153,
+    "gn:latitude":15.16296,
+    "gn:longitude":-23.70784,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Passo de Vaca",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319153: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319153"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014788,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Passo de Vaca",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",

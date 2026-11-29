@@ -9,7 +9,20 @@
     "geom:bbox":"-23.66503,15.09887,-23.66503,15.09887",
     "geom:latitude":15.09887,
     "geom:longitude":-23.66503,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11996052",
+    "gn:asciiname":"Lem Vieira",
+    "gn:country_code":"CV",
+    "gn:dem":337,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398748,
+    "gn:latitude":15.09887,
+    "gn:longitude":-23.66503,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Lem Vieira",
     "gn:population":106,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398748: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398748"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015279,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lem Vieira",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",
