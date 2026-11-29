@@ -9,7 +9,20 @@
     "geom:bbox":"-23.53344,15.10151,-23.53344,15.10151",
     "geom:latitude":15.10151,
     "geom:longitude":-23.53344,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11996053",
+    "gn:asciiname":"Ribeira Seca",
+    "gn:country_code":"CV",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645775,
+    "gn:latitude":15.10151,
+    "gn:longitude":-23.53344,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Ribeira Seca",
     "gn:population":638,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670311 (Santa Cruz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645775: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645775"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016025,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ribeira Seca",
     "wof:parent_id":85670311,
     "wof:placetype":"locality",

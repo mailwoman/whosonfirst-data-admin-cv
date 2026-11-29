@@ -9,6 +9,19 @@
     "geom:bbox":"-23.63054,15.05739,-23.63054,15.05739",
     "geom:latitude":15.05739,
     "geom:longitude":-23.63054,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"11996055",
+    "gn:asciiname":"Palhao",
+    "gn:country_code":"CV",
+    "gn:dem":618,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398831,
+    "gn:latitude":15.05739,
+    "gn:longitude":-23.63054,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Palh\u00e3o",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670315 (S\u00e3o Salvador do Mundo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398831: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398831"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015342,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Palh\u00e3o",
     "wof:parent_id":85670315,
     "wof:placetype":"locality",

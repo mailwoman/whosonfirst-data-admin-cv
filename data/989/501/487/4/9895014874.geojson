@@ -9,6 +9,19 @@
     "geom:bbox":"-23.67118,15.12909,-23.67118,15.12909",
     "geom:latitude":15.12909,
     "geom:longitude":-23.67118,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11996052",
+    "gn:asciiname":"QuatroCaminhos",
+    "gn:country_code":"CV",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13319264,
+    "gn:latitude":15.12909,
+    "gn:longitude":-23.67118,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Quatro Caminhos",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319264"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014874,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Quatro Caminhos",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",

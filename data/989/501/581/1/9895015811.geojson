@@ -9,6 +9,19 @@
     "geom:bbox":"-24.69805,14.85765,-24.69805,14.85765",
     "geom:latitude":14.85765,
     "geom:longitude":-24.69805,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"11429279",
+    "gn:asciiname":"MonteNhaPreta",
+    "gn:country_code":"CV",
+    "gn:dem":262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13480675,
+    "gn:latitude":14.85765,
+    "gn:longitude":-24.69805,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Monte Nh\u00e3 Preta",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670279 (Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13480675: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13480675"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015811,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Monte Nh\u00e3 Preta",
     "wof:parent_id":85670279,
     "wof:placetype":"locality",

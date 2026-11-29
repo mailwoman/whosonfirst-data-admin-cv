@@ -9,6 +9,19 @@
     "geom:bbox":"-24.99184,17.11462,-24.99184,17.11462",
     "geom:latitude":17.11462,
     "geom:longitude":-24.99184,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11996043",
+    "gn:asciiname":"LombodeCanequinha",
+    "gn:country_code":"CV",
+    "gn:dem":274,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13204392,
+    "gn:latitude":17.11462,
+    "gn:longitude":-24.99184,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Lombo de Canequinha",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670369 (Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13204392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13204392"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014251,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lombo de Canequinha",
     "wof:parent_id":85670369,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"-24.71392,14.83627,-24.71392,14.83627",
     "geom:latitude":14.83627,
     "geom:longitude":-24.71392,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"11468093",
+    "gn:asciiname":"Campo da Porca",
+    "gn:country_code":"CV",
+    "gn:dem":700,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13480748,
+    "gn:latitude":14.83627,
+    "gn:longitude":-24.71392,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Campo da Porca",
     "gn:population":1,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670279 (Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13480748: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13480748"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015827,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Campo da Porca",
     "wof:parent_id":85670279,
     "wof:placetype":"locality",

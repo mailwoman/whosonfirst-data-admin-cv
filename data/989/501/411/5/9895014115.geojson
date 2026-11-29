@@ -9,6 +9,19 @@
     "geom:bbox":"-25.20385,17.03853,-25.20385,17.03853",
     "geom:latitude":17.03853,
     "geom:longitude":-25.20385,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"CavoucoSilva",
+    "gn:country_code":"CV",
+    "gn:dem":700,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163179,
+    "gn:latitude":17.03853,
+    "gn:longitude":-25.20385,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Cavouco Silva",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163179"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014115,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Cavouco Silva",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

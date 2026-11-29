@@ -9,7 +9,20 @@
     "geom:bbox":"-23.55792,15.11417,-23.55792,15.11417",
     "geom:latitude":15.11417,
     "geom:longitude":-23.55792,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11996053",
+    "gn:asciiname":"Chao de Gui",
+    "gn:country_code":"CV",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13399169,
+    "gn:latitude":15.11417,
+    "gn:longitude":-23.55792,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Ch\u00e3o de Gui",
     "gn:population":27,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670311 (Santa Cruz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13399169: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13399169"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015606,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3o de Gui",
     "wof:parent_id":85670311,
     "wof:placetype":"locality",

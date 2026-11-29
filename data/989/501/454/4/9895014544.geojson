@@ -9,6 +9,19 @@
     "geom:bbox":"-22.82421,15.99579,-22.82421,15.99579",
     "geom:latitude":15.99579,
     "geom:longitude":-22.82421,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996041",
+    "gn:asciiname":"SaltoMentira",
+    "gn:country_code":"CV",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13306495,
+    "gn:latitude":15.99579,
+    "gn:longitude":-22.82421,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Salto Mentira",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670339 (Boa Vista), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13306495: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13306495"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014544,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Salto Mentira",
     "wof:parent_id":85670339,
     "wof:placetype":"locality",

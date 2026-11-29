@@ -9,6 +9,19 @@
     "geom:bbox":"-25.06128,17.12836,-25.06128,17.12836",
     "geom:latitude":17.12836,
     "geom:longitude":-25.06128,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"JoaoG.",
+    "gn:country_code":"CV",
+    "gn:dem":593,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163303,
+    "gn:latitude":17.12836,
+    "gn:longitude":-25.06128,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Jo\u00e3o G.",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163303: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163303"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014192,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Jo\u00e3o G.",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

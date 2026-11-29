@@ -9,6 +9,19 @@
     "geom:bbox":"-23.66961,14.98189,-23.66961,14.98189",
     "geom:latitude":14.98189,
     "geom:longitude":-23.66961,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11996059",
+    "gn:asciiname":"Cabeceira",
+    "gn:country_code":"CV",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13459430,
+    "gn:latitude":14.98189,
+    "gn:longitude":-23.66961,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Cabeceira",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13459430: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13459430"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015776,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Cabeceira",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-25.23368,17.09084,-25.23368,17.09084",
     "geom:latitude":17.09084,
     "geom:longitude":-25.23368,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996042",
+    "gn:asciiname":"RabodeCouco",
+    "gn:country_code":"CV",
+    "gn:dem":872,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162936,
+    "gn:latitude":17.09084,
+    "gn:longitude":-25.23368,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Rabo de Couco",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162936: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162936"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014001,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Rabo de Couco",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

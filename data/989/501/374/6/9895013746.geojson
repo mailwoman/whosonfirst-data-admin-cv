@@ -9,6 +9,19 @@
     "geom:bbox":"-25.26679,17.07301,-25.26679,17.07301",
     "geom:latitude":17.07301,
     "geom:longitude":-25.26679,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996042",
+    "gn:asciiname":"MonteAlecrim",
+    "gn:country_code":"CV",
+    "gn:dem":1241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13137437,
+    "gn:latitude":17.07301,
+    "gn:longitude":-25.26679,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Monte Alecrim",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13137437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13137437"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013746,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Monte Alecrim",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

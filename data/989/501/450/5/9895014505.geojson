@@ -9,6 +9,19 @@
     "geom:bbox":"-22.79346,16.08736,-22.79346,16.08736",
     "geom:latitude":16.08736,
     "geom:longitude":-22.79346,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996041",
+    "gn:asciiname":"NhaPiripiri",
+    "gn:country_code":"CV",
+    "gn:dem":340,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13293245,
+    "gn:latitude":16.08736,
+    "gn:longitude":-22.79346,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Nh\u00e3 Piripiri",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670339 (Boa Vista), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13293245: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13293245"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014505,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Nh\u00e3 Piripiri",
     "wof:parent_id":85670339,
     "wof:placetype":"locality",

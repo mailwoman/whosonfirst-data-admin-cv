@@ -9,6 +9,19 @@
     "geom:bbox":"-25.17794,17.15255,-25.17794,17.15255",
     "geom:latitude":17.15255,
     "geom:longitude":-25.17794,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11996045",
+    "gn:asciiname":"RibeiradeInverno",
+    "gn:country_code":"CV",
+    "gn:dem":317,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163186,
+    "gn:latitude":17.15255,
+    "gn:longitude":-25.17794,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ribeira de Inverno",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163186: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163186"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014119,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ribeira de Inverno",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"-25.04063,17.16753,-25.04063,17.16753",
     "geom:latitude":17.16753,
     "geom:longitude":-25.04063,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"Ciano",
+    "gn:country_code":"CV",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162813,
+    "gn:latitude":17.16753,
+    "gn:longitude":-25.04063,
+    "gn:modification_date":"2026-06-19",
+    "gn:name":"Ciano",
     "gn:population":26,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162813"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895013937,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ciano",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

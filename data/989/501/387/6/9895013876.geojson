@@ -9,6 +9,19 @@
     "geom:bbox":"-25.04006,17.09708,-25.04006,17.09708",
     "geom:latitude":17.09708,
     "geom:longitude":-25.04006,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"Paris",
+    "gn:country_code":"CV",
+    "gn:dem":1196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162686,
+    "gn:latitude":17.09708,
+    "gn:longitude":-25.04006,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Paris",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162686: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162686"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013876,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Paris",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

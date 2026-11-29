@@ -9,6 +9,19 @@
     "geom:bbox":"-25.12685,17.13954,-25.12685,17.13954",
     "geom:latitude":17.13954,
     "geom:longitude":-25.12685,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"Ponta",
+    "gn:country_code":"CV",
+    "gn:dem":506,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13457022,
+    "gn:latitude":17.13954,
+    "gn:longitude":-25.12685,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Ponta",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13457022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13457022"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015711,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ponta",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

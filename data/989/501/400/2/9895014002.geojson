@@ -9,6 +9,19 @@
     "geom:bbox":"-25.09922,17.16643,-25.09922,17.16643",
     "geom:latitude":17.16643,
     "geom:longitude":-25.09922,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"BocadoCurral",
+    "gn:country_code":"CV",
+    "gn:dem":397,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162938,
+    "gn:latitude":17.16643,
+    "gn:longitude":-25.09922,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Boca do Curral",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162938: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162938"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014002,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Boca do Curral",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

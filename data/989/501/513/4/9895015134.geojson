@@ -9,6 +9,19 @@
     "geom:bbox":"-23.626,15.11831,-23.626,15.11831",
     "geom:latitude":15.11831,
     "geom:longitude":-23.626,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11996044",
+    "gn:asciiname":"Roma",
+    "gn:country_code":"CV",
+    "gn:dem":307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13398559,
+    "gn:latitude":15.11831,
+    "gn:longitude":-23.626,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Rom\u00e3",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670301 (Santa Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398559: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398559"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015134,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Rom\u00e3",
     "wof:parent_id":85670301,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"-24.70095,14.88556,-24.70095,14.88556",
     "geom:latitude":14.88556,
     "geom:longitude":-24.70095,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"11429279",
+    "gn:asciiname":"Boa Esperanca",
+    "gn:country_code":"CV",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13480665,
+    "gn:latitude":14.88556,
+    "gn:longitude":-24.70095,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Boa Esperan\u00e7a",
     "gn:population":5,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670279 (Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13480665: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13480665"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015807,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Boa Esperan\u00e7a",
     "wof:parent_id":85670279,
     "wof:placetype":"locality",

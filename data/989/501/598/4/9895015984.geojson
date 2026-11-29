@@ -9,6 +9,19 @@
     "geom:bbox":"-24.34662,14.88737,-24.34662,14.88737",
     "geom:latitude":14.88737,
     "geom:longitude":-24.34662,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996040",
+    "gn:asciiname":"Chupadeiro",
+    "gn:country_code":"CV",
+    "gn:dem":1050,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13492289,
+    "gn:latitude":14.88737,
+    "gn:longitude":-24.34662,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Chupadeiro",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670293 (Santa Catarina do Fogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13492289: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13492289"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015984,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Chupadeiro",
     "wof:parent_id":85670293,
     "wof:placetype":"locality",

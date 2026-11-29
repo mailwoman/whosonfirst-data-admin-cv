@@ -9,6 +9,19 @@
     "geom:bbox":"-22.79124,16.05443,-22.79124,16.05443",
     "geom:latitude":16.05443,
     "geom:longitude":-22.79124,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996041",
+    "gn:asciiname":"HortadoVelho",
+    "gn:country_code":"CV",
+    "gn:dem":394,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13293209,
+    "gn:latitude":16.05443,
+    "gn:longitude":-22.79124,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Horta do Velho",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670339 (Boa Vista), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13293209: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13293209"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014503,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Horta do Velho",
     "wof:parent_id":85670339,
     "wof:placetype":"locality",

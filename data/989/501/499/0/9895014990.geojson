@@ -9,6 +9,19 @@
     "geom:bbox":"-23.73719,15.1893,-23.73719,15.1893",
     "geom:latitude":15.1893,
     "geom:longitude":-23.73719,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"11996052",
+    "gn:asciiname":"ChadeLagoa",
+    "gn:country_code":"CV",
+    "gn:dem":565,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13319434,
+    "gn:latitude":15.1893,
+    "gn:longitude":-23.73719,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Ch\u00e3 de Lagoa",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319434"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014990,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 de Lagoa",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

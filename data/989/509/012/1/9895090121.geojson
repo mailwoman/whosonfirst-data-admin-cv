@@ -9,6 +9,18 @@
     "geom:bbox":"-24.27222,16.56565,-24.27222,16.56565",
     "geom:latitude":16.56565,
     "geom:longitude":-24.27222,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"PontadoBodegal",
+    "gn:country_code":"CV",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253832,
+    "gn:latitude":16.56565,
+    "gn:longitude":-24.27222,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Ponta do Bodegal",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670347 (Ribeira Brava), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253832: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253832"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090121,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ponta do Bodegal",
     "wof:parent_id":85670347,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-24.312,16.61216,-24.312,16.61216",
     "geom:latitude":16.61216,
     "geom:longitude":-24.312,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"11996039",
+    "gn:asciiname":"Januario",
+    "gn:country_code":"CV",
+    "gn:dem":312,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253834,
+    "gn:latitude":16.61216,
+    "gn:longitude":-24.312,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Janu\u00e1rio",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670347 (Ribeira Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253834: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253834"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014381,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Janu\u00e1rio",
     "wof:parent_id":85670347,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-25.14239,17.07767,-25.14239,17.07767",
     "geom:latitude":17.07767,
     "geom:longitude":-25.14239,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"LombodeNossaSenhoradeLuz",
+    "gn:country_code":"CV",
+    "gn:dem":966,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162795,
+    "gn:latitude":17.07767,
+    "gn:longitude":-25.14239,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Lombo de Nossa Senhora de Luz",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162795: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162795"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013927,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lombo de Nossa Senhora de Luz",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

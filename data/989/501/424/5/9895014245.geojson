@@ -9,6 +9,19 @@
     "geom:bbox":"-24.97389,17.10357,-24.97389,17.10357",
     "geom:latitude":17.10357,
     "geom:longitude":-24.97389,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11996043",
+    "gn:asciiname":"VelaEstendida",
+    "gn:country_code":"CV",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13204381,
+    "gn:latitude":17.10357,
+    "gn:longitude":-24.97389,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Vela Estendida",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670369 (Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13204381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13204381"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014245,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Vela Estendida",
     "wof:parent_id":85670369,
     "wof:placetype":"locality",

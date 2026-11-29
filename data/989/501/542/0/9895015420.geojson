@@ -9,7 +9,20 @@
     "geom:bbox":"-23.60087,15.00754,-23.60087,15.00754",
     "geom:latitude":15.00754,
     "geom:longitude":-23.60087,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11468611",
+    "gn:asciiname":"Guarda Vento",
+    "gn:country_code":"CV",
+    "gn:dem":607,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13398926,
+    "gn:latitude":15.00754,
+    "gn:longitude":-23.60087,
+    "gn:modification_date":"2026-06-15",
+    "gn:name":"Guarda Vento",
     "gn:population":2,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398926: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398926"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015420,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Guarda Vento",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

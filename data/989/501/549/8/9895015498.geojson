@@ -9,6 +9,19 @@
     "geom:bbox":"-23.57752,15.03433,-23.57752,15.03433",
     "geom:latitude":15.03433,
     "geom:longitude":-23.57752,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11468611",
+    "gn:asciiname":"LemPereira",
+    "gn:country_code":"CV",
+    "gn:dem":326,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13399031,
+    "gn:latitude":15.03433,
+    "gn:longitude":-23.57752,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Lem Pereira",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670319 (S\u00e3o Louren\u00e7o dos \u00d3rg\u00e3os), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13399031: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13399031"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015498,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lem Pereira",
     "wof:parent_id":85670319,
     "wof:placetype":"locality",

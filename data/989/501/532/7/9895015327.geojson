@@ -9,6 +9,19 @@
     "geom:bbox":"-23.60975,15.00301,-23.60975,15.00301",
     "geom:latitude":15.00301,
     "geom:longitude":-23.60975,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"11468611",
+    "gn:asciiname":"CachorroMor",
+    "gn:country_code":"CV",
+    "gn:dem":609,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13398807,
+    "gn:latitude":15.00301,
+    "gn:longitude":-23.60975,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Cachorro Mor",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398807: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398807"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015327,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Cachorro Mor",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

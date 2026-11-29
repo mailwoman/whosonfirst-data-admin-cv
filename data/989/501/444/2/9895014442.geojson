@@ -9,6 +9,19 @@
     "geom:bbox":"-22.95741,16.77534,-22.95741,16.77534",
     "geom:latitude":16.77534,
     "geom:longitude":-22.95741,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"11996036",
+    "gn:asciiname":"Lajedo",
+    "gn:country_code":"CV",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13255384,
+    "gn:latitude":16.77534,
+    "gn:longitude":-22.95741,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Lajedo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670341 (Sal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13255384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13255384"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014442,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lajedo",
     "wof:parent_id":85670341,
     "wof:placetype":"locality",

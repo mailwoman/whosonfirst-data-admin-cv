@@ -9,6 +9,19 @@
     "geom:bbox":"-23.66443,14.95975,-23.66443,14.95975",
     "geom:latitude":14.95975,
     "geom:longitude":-23.66443,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"11996059",
+    "gn:asciiname":"SaoGoncalo",
+    "gn:country_code":"CV",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13459416,
+    "gn:latitude":14.95975,
+    "gn:longitude":-23.66443,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"S\u00e3o Gon\u00e7alo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13459416: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13459416"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015773,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"S\u00e3o Gon\u00e7alo",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-22.72725,16.14359,-22.72725,16.14359",
     "geom:latitude":16.14359,
     "geom:longitude":-22.72725,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996049",
+    "gn:asciiname":"EspinhadeJabe",
+    "gn:country_code":"CV",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13257859,
+    "gn:latitude":16.14359,
+    "gn:longitude":-22.72725,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Espinha de Jabe",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670339 (Boa Vista), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13257859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13257859"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014467,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Espinha de Jabe",
     "wof:parent_id":85670339,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-25.11593,17.09461,-25.11593,17.09461",
     "geom:latitude":17.09461,
     "geom:longitude":-25.11593,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"Tortolho",
+    "gn:country_code":"CV",
+    "gn:dem":1176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162623,
+    "gn:latitude":17.09461,
+    "gn:longitude":-25.11593,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Tort\u00f4lho",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162623: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162623"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013848,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Tort\u00f4lho",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

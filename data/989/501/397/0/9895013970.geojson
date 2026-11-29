@@ -9,6 +9,19 @@
     "geom:bbox":"-25.21588,17.06073,-25.21588,17.06073",
     "geom:latitude":17.06073,
     "geom:longitude":-25.21588,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"LombodeNicolau",
+    "gn:country_code":"CV",
+    "gn:dem":1005,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162867,
+    "gn:latitude":17.06073,
+    "gn:longitude":-25.21588,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Lombo de Nicolau",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162867"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013970,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lombo de Nicolau",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

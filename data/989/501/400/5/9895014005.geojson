@@ -9,6 +9,19 @@
     "geom:bbox":"-24.99296,17.09367,-24.99296,17.09367",
     "geom:latitude":17.09367,
     "geom:longitude":-24.99296,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11996043",
+    "gn:asciiname":"CovadadeBaixo",
+    "gn:country_code":"CV",
+    "gn:dem":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162941,
+    "gn:latitude":17.09367,
+    "gn:longitude":-24.99296,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Covada de Baixo",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670369 (Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162941"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014005,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Covada de Baixo",
     "wof:parent_id":85670369,
     "wof:placetype":"locality",

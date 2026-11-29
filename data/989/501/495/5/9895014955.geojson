@@ -9,7 +9,20 @@
     "geom:bbox":"-23.68863,15.207,-23.68863,15.207",
     "geom:latitude":15.207,
     "geom:longitude":-23.68863,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11996054",
+    "gn:asciiname":"Lagoa",
+    "gn:country_code":"CV",
+    "gn:dem":364,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13319378,
+    "gn:latitude":15.207,
+    "gn:longitude":-23.68863,
+    "gn:modification_date":"2026-06-15",
+    "gn:name":"Lagoa",
     "gn:population":23,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319378"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895014955,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lagoa",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

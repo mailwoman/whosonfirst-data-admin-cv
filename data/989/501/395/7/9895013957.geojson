@@ -9,7 +9,20 @@
     "geom:bbox":"-25.07882,17.17679,-25.07882,17.17679",
     "geom:latitude":17.17679,
     "geom:longitude":-25.07882,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"Fachoca",
+    "gn:country_code":"CV",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162849,
+    "gn:latitude":17.17679,
+    "gn:longitude":-25.07882,
+    "gn:modification_date":"2026-06-19",
+    "gn:name":"Fachoca",
     "gn:population":1,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162849: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162849"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895013957,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Fachoca",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

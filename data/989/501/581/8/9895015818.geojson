@@ -9,6 +9,19 @@
     "geom:bbox":"-24.71331,14.84357,-24.71331,14.84357",
     "geom:latitude":14.84357,
     "geom:longitude":-24.71331,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"11468093",
+    "gn:asciiname":"ChaQueimado",
+    "gn:country_code":"CV",
+    "gn:dem":771,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13480709,
+    "gn:latitude":14.84357,
+    "gn:longitude":-24.71331,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Ch\u00e3 Queimado",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670279 (Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13480709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13480709"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015818,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 Queimado",
     "wof:parent_id":85670279,
     "wof:placetype":"locality",

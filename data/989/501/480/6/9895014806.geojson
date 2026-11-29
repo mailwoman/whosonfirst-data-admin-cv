@@ -9,6 +9,19 @@
     "geom:bbox":"-23.64339,15.14948,-23.64339,15.14948",
     "geom:latitude":15.14948,
     "geom:longitude":-23.64339,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11996056",
+    "gn:asciiname":"Apertado",
+    "gn:country_code":"CV",
+    "gn:dem":306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13319178,
+    "gn:latitude":15.14948,
+    "gn:longitude":-23.64339,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Apertado",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670305 (S\u00e3o Miguel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13319178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13319178"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014806,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Apertado",
     "wof:parent_id":85670305,
     "wof:placetype":"locality",

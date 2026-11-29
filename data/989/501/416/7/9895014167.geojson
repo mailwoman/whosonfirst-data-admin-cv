@@ -9,6 +9,19 @@
     "geom:bbox":"-25.09801,17.14554,-25.09801,17.14554",
     "geom:latitude":17.14554,
     "geom:longitude":-25.09801,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"Travessa",
+    "gn:country_code":"CV",
+    "gn:dem":695,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163264,
+    "gn:latitude":17.14554,
+    "gn:longitude":-25.09801,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Travessa",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163264"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014167,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Travessa",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

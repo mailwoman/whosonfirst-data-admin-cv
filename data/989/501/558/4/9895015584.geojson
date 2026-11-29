@@ -9,6 +9,19 @@
     "geom:bbox":"-23.56929,15.06666,-23.56929,15.06666",
     "geom:latitude":15.06666,
     "geom:longitude":-23.56929,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"11996055",
+    "gn:asciiname":"Achadinha",
+    "gn:country_code":"CV",
+    "gn:dem":296,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13399143,
+    "gn:latitude":15.06666,
+    "gn:longitude":-23.56929,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Achadinha",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670319 (S\u00e3o Louren\u00e7o dos \u00d3rg\u00e3os), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13399143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13399143"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015584,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Achadinha",
     "wof:parent_id":85670319,
     "wof:placetype":"locality",

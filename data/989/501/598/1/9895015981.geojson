@@ -9,6 +9,19 @@
     "geom:bbox":"-24.35389,14.89111,-24.35389,14.89111",
     "geom:latitude":14.89111,
     "geom:longitude":-24.35389,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996040",
+    "gn:asciiname":"AchadaChupadeiro",
+    "gn:country_code":"CV",
+    "gn:dem":1139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13492276,
+    "gn:latitude":14.89111,
+    "gn:longitude":-24.35389,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Achada Chupadeiro",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670293 (Santa Catarina do Fogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13492276: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13492276"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015981,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Achada Chupadeiro",
     "wof:parent_id":85670293,
     "wof:placetype":"locality",

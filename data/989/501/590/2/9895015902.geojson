@@ -9,7 +9,20 @@
     "geom:bbox":"-24.48043,14.94383,-24.48043,14.94383",
     "geom:latitude":14.94383,
     "geom:longitude":-24.48043,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996051",
+    "gn:asciiname":"Santo Antonio",
+    "gn:country_code":"CV",
+    "gn:dem":616,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13490893,
+    "gn:latitude":14.94383,
+    "gn:longitude":-24.48043,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Santo Ant\u00f3nio",
     "gn:population":540,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490893"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015902,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Santo Ant\u00f3nio",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

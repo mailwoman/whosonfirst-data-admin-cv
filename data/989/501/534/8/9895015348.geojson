@@ -9,6 +9,19 @@
     "geom:bbox":"-23.60441,15.06436,-23.60441,15.06436",
     "geom:latitude":15.06436,
     "geom:longitude":-23.60441,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"11996055",
+    "gn:asciiname":"CovaoVaranda",
+    "gn:country_code":"CV",
+    "gn:dem":328,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398839,
+    "gn:latitude":15.06436,
+    "gn:longitude":-23.60441,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Cov\u00e3o Varanda",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670315 (S\u00e3o Salvador do Mundo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398839: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398839"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015348,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Cov\u00e3o Varanda",
     "wof:parent_id":85670315,
     "wof:placetype":"locality",

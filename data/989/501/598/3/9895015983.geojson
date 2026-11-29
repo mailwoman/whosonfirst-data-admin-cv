@@ -9,6 +9,19 @@
     "geom:bbox":"-24.32467,14.8767,-24.32467,14.8767",
     "geom:latitude":14.8767,
     "geom:longitude":-24.32467,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996040",
+    "gn:asciiname":"AchadaRama",
+    "gn:country_code":"CV",
+    "gn:dem":518,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13492288,
+    "gn:latitude":14.8767,
+    "gn:longitude":-24.32467,
+    "gn:modification_date":"2025-08-15",
+    "gn:name":"Achada Rama",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670293 (Santa Catarina do Fogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13492288: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13492288"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015983,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Achada Rama",
     "wof:parent_id":85670293,
     "wof:placetype":"locality",

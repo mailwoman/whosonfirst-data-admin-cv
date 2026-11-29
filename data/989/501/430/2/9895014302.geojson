@@ -9,6 +9,19 @@
     "geom:bbox":"-25.21126,16.99497,-25.21126,16.99497",
     "geom:latitude":16.99497,
     "geom:longitude":-25.21126,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996050",
+    "gn:asciiname":"CovadadeJohn",
+    "gn:country_code":"CV",
+    "gn:dem":845,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13216093,
+    "gn:latitude":16.99497,
+    "gn:longitude":-25.21126,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Covada de John",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13216093: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13216093"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014302,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Covada de John",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-23.66854,15.25016,-23.66854,15.25016",
     "geom:latitude":15.25016,
     "geom:longitude":-23.66854,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Porto Formoso",
+    "gn:country_code":"CV",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3374603,
+    "gn:latitude":15.25016,
+    "gn:longitude":-23.66854,
+    "gn:modification_date":"2025-05-15",
+    "gn:name":"Porto Formoso",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3374603: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3374603"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090105,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932429,
     "wof:name":"Porto Formoso",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

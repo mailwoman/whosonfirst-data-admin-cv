@@ -9,6 +9,19 @@
     "geom:bbox":"-23.68235,15.19296,-23.68235,15.19296",
     "geom:latitude":15.19296,
     "geom:longitude":-23.68235,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"11996056",
+    "gn:asciiname":"Fundinho",
+    "gn:country_code":"CV",
+    "gn:dem":360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13318911,
+    "gn:latitude":15.19296,
+    "gn:longitude":-23.68235,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Fundinho",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13318911: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13318911"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014626,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Fundinho",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

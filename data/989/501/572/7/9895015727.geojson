@@ -9,6 +9,19 @@
     "geom:bbox":"-23.74007,15.20501,-23.74007,15.20501",
     "geom:latitude":15.20501,
     "geom:longitude":-23.74007,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11996054",
+    "gn:asciiname":"Figueira",
+    "gn:country_code":"CV",
+    "gn:dem":439,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13458352,
+    "gn:latitude":15.20501,
+    "gn:longitude":-23.74007,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Figueira",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13458352: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13458352"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015727,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Figueira",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-23.66977,14.96926,-23.66977,14.96926",
     "geom:latitude":14.96926,
     "geom:longitude":-23.66977,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"11996059",
+    "gn:asciiname":"VistaPereira",
+    "gn:country_code":"CV",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13459461,
+    "gn:latitude":14.96926,
+    "gn:longitude":-23.66977,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Vista Pereira",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670327 (Ribeira Grande de Santiago), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13459461: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13459461"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015787,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Vista Pereira",
     "wof:parent_id":85670327,
     "wof:placetype":"locality",

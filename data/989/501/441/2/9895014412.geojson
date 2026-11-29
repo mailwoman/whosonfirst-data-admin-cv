@@ -9,7 +9,20 @@
     "geom:bbox":"-24.30713,16.61492,-24.30713,16.61492",
     "geom:latitude":16.61492,
     "geom:longitude":-24.30713,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"11996039",
+    "gn:asciiname":"Pombas",
+    "gn:country_code":"CV",
+    "gn:dem":292,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253951,
+    "gn:latitude":16.61492,
+    "gn:longitude":-24.30713,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Pombas",
     "gn:population":98,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670347 (Ribeira Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253951"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895014412,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Pombas",
     "wof:parent_id":85670347,
     "wof:placetype":"locality",

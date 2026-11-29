@@ -9,7 +9,20 @@
     "geom:bbox":"-25.07669,17.1332,-25.07669,17.1332",
     "geom:latitude":17.1332,
     "geom:longitude":-25.07669,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"Faja de Cima",
+    "gn:country_code":"CV",
+    "gn:dem":887,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163195,
+    "gn:latitude":17.1332,
+    "gn:longitude":-25.07669,
+    "gn:modification_date":"2026-06-19",
+    "gn:name":"Faj\u00e3 de Cima",
     "gn:population":4,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163195"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895014127,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Faj\u00e3 de Cima",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

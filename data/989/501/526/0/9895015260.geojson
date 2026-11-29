@@ -9,6 +9,19 @@
     "geom:bbox":"-23.57131,15.10225,-23.57131,15.10225",
     "geom:latitude":15.10225,
     "geom:longitude":-23.57131,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"11996053",
+    "gn:asciiname":"Gudelha",
+    "gn:country_code":"CV",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13398723,
+    "gn:latitude":15.10225,
+    "gn:longitude":-23.57131,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Gudelha",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670311 (Santa Cruz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398723: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398723"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015260,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Gudelha",
     "wof:parent_id":85670311,
     "wof:placetype":"locality",

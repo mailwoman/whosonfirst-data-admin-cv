@@ -9,7 +9,20 @@
     "geom:bbox":"-23.20681,15.13089,-23.20681,15.13089",
     "geom:latitude":15.13089,
     "geom:longitude":-23.20681,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7669150",
+    "gn:asciiname":"Ponta Preta",
+    "gn:country_code":"CV",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645892,
+    "gn:latitude":15.13089,
+    "gn:longitude":-23.20681,
+    "gn:modification_date":"2026-06-18",
+    "gn:name":"Ponta Preta",
     "gn:population":78,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670335 (Maio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645892: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645892"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895016045,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ponta Preta",
     "wof:parent_id":85670335,
     "wof:placetype":"locality",

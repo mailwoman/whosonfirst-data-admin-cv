@@ -9,7 +9,20 @@
     "geom:bbox":"-23.69898,15.24199,-23.69898,15.24199",
     "geom:latitude":15.24199,
     "geom:longitude":-23.69898,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11996054",
+    "gn:asciiname":"Carreira",
+    "gn:country_code":"CV",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13458358,
+    "gn:latitude":15.24199,
+    "gn:longitude":-23.69898,
+    "gn:modification_date":"2026-06-15",
+    "gn:name":"Carreira",
     "gn:population":98,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13458358: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13458358"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895015730,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Carreira",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-24.48977,14.94679,-24.48977,14.94679",
     "geom:latitude":14.94679,
     "geom:longitude":-24.48977,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996051",
+    "gn:asciiname":"NossaSenhordaLuz",
+    "gn:country_code":"CV",
+    "gn:dem":490,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13490999,
+    "gn:latitude":14.94679,
+    "gn:longitude":-24.48977,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Nossa Senhor da Luz",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13490999: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13490999"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015954,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Nossa Senhor da Luz",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

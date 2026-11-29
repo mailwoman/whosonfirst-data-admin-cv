@@ -9,6 +9,19 @@
     "geom:bbox":"-24.34891,14.90475,-24.34891,14.90475",
     "geom:latitude":14.90475,
     "geom:longitude":-24.34891,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"11996040",
+    "gn:asciiname":"MontePreto",
+    "gn:country_code":"CV",
+    "gn:dem":1374,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13492273,
+    "gn:latitude":14.90475,
+    "gn:longitude":-24.34891,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Monte Preto",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670293 (Santa Catarina do Fogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13492273: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13492273"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015979,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Monte Preto",
     "wof:parent_id":85670293,
     "wof:placetype":"locality",

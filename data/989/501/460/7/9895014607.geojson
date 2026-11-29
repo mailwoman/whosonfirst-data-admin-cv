@@ -9,6 +9,19 @@
     "geom:bbox":"-23.7093,15.27757,-23.7093,15.27757",
     "geom:latitude":15.27757,
     "geom:longitude":-23.7093,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"11996054",
+    "gn:asciiname":"PedraBranca",
+    "gn:country_code":"CV",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13307069,
+    "gn:latitude":15.27757,
+    "gn:longitude":-23.7093,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Pedra Branca",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670299 (Tarrafal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13307069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13307069"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014607,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Pedra Branca",
     "wof:parent_id":85670299,
     "wof:placetype":"locality",

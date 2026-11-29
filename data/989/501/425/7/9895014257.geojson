@@ -9,6 +9,19 @@
     "geom:bbox":"-24.11369,16.61013,-24.11369,16.61013",
     "geom:latitude":16.61013,
     "geom:longitude":-24.11369,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"11996039",
+    "gn:asciiname":"AltaClara",
+    "gn:country_code":"CV",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13212148,
+    "gn:latitude":16.61013,
+    "gn:longitude":-24.11369,
+    "gn:modification_date":"2025-02-19",
+    "gn:name":"Alta Clara",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670347 (Ribeira Brava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13212148: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13212148"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014257,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Alta Clara",
     "wof:parent_id":85670347,
     "wof:placetype":"locality",

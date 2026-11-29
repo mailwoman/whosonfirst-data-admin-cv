@@ -9,6 +9,19 @@
     "geom:bbox":"-24.37621,15.02588,-24.37621,15.02588",
     "geom:latitude":15.02588,
     "geom:longitude":-24.37621,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"11996037",
+    "gn:asciiname":"MontePiorro",
+    "gn:country_code":"CV",
+    "gn:dem":573,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13485638,
+    "gn:latitude":15.02588,
+    "gn:longitude":-24.37621,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Monte Piorro",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670287 (Mosteiros), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13485638: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13485638"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015852,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Monte Piorro",
     "wof:parent_id":85670287,
     "wof:placetype":"locality",

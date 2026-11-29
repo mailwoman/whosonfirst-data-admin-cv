@@ -9,6 +9,19 @@
     "geom:bbox":"-24.49996,14.93085,-24.49996,14.93085",
     "geom:latitude":14.93085,
     "geom:longitude":-24.49996,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"11996051",
+    "gn:asciiname":"CasadeRepousoBetania",
+    "gn:country_code":"CV",
+    "gn:dem":410,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13491019,
+    "gn:latitude":14.93085,
+    "gn:longitude":-24.49996,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Casa de Repouso Bet\u00e3nia",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670283 (S\u00e3o Filipe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13491019: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13491019"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895015964,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Casa de Repouso Bet\u00e3nia",
     "wof:parent_id":85670283,
     "wof:placetype":"locality",

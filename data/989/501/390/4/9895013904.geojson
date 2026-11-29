@@ -9,6 +9,19 @@
     "geom:bbox":"-25.10693,17.15828,-25.10693,17.15828",
     "geom:latitude":17.15828,
     "geom:longitude":-25.10693,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"FajadoMatodeCima",
+    "gn:country_code":"CV",
+    "gn:dem":518,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162750,
+    "gn:latitude":17.15828,
+    "gn:longitude":-25.10693,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Faj\u00e3 do Mato de Cima",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162750: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162750"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013904,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Faj\u00e3 do Mato de Cima",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-25.07041,17.13003,-25.07041,17.13003",
     "geom:latitude":17.13003,
     "geom:longitude":-25.07041,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"Losna",
+    "gn:country_code":"CV",
+    "gn:dem":659,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162834,
+    "gn:latitude":17.13003,
+    "gn:longitude":-25.07041,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Losn\u00e3",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162834: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162834"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013948,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Losn\u00e3",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

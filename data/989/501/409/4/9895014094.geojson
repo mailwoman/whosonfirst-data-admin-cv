@@ -9,6 +9,19 @@
     "geom:bbox":"-25.04774,17.12557,-25.04774,17.12557",
     "geom:latitude":17.12557,
     "geom:longitude":-25.04774,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"11996043",
+    "gn:asciiname":"ChadeJoaoVaz",
+    "gn:country_code":"CV",
+    "gn:dem":695,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163118,
+    "gn:latitude":17.12557,
+    "gn:longitude":-25.04774,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ch\u00e3 de Jo\u00e3o Vaz",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670369 (Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163118: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163118"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895014094,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Ch\u00e3 de Jo\u00e3o Vaz",
     "wof:parent_id":85670369,
     "wof:placetype":"locality",

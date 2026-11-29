@@ -9,7 +9,20 @@
     "geom:bbox":"-25.1251,17.13776,-25.1251,17.13776",
     "geom:latitude":17.13776,
     "geom:longitude":-25.1251,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468615",
+    "gn:asciiname":"Alumeiro",
+    "gn:country_code":"CV",
+    "gn:dem":506,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163329,
+    "gn:latitude":17.13776,
+    "gn:longitude":-25.1251,
+    "gn:modification_date":"2026-06-19",
+    "gn:name":"Alumeiro",
     "gn:population":19,
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163329"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895014204,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Alumeiro",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",

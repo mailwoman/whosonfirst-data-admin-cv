@@ -9,6 +9,19 @@
     "geom:bbox":"-25.26036,17.11653,-25.26036,17.11653",
     "geom:latitude":17.11653,
     "geom:longitude":-25.26036,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"11996042",
+    "gn:asciiname":"MorrimdeCampimPreto",
+    "gn:country_code":"CV",
+    "gn:dem":280,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13137432,
+    "gn:latitude":17.11653,
+    "gn:longitude":-25.26036,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Morrim de Campim Preto",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670359 (Porto Novo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13137432: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13137432"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013744,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Morrim de Campim Preto",
     "wof:parent_id":85670359,
     "wof:placetype":"locality",

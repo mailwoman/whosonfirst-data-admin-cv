@@ -9,6 +9,19 @@
     "geom:bbox":"-25.07462,17.17093,-25.07462,17.17093",
     "geom:latitude":17.17093,
     "geom:longitude":-25.07462,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11468013",
+    "gn:asciiname":"LombodeCruz",
+    "gn:country_code":"CV",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13162651,
+    "gn:latitude":17.17093,
+    "gn:longitude":-25.07462,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Lombo de Cruz",
+    "gn:timezone":"Atlantic/Cape_Verde",
     "iso:country":"CV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85670363 (Ribeira Grande), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13162651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13162651"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895013859,
-    "wof:lastmodified":1795734980,
+    "wof:lastmodified":1795932429,
     "wof:name":"Lombo de Cruz",
     "wof:parent_id":85670363,
     "wof:placetype":"locality",
