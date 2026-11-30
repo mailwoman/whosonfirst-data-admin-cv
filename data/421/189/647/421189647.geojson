@@ -13,6 +13,13 @@
     "lbl:bbox":"-22.970611,16.737,-22.930611,16.777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8521418: \"Espargos\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8521418"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -181,6 +188,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8521418,
         "gp:id":1310861,
         "qs_pg:id":1115513,
         "wd:id":"Q498968"
@@ -197,7 +205,7 @@
         }
     ],
     "wof:id":421189647,
-    "wof:lastmodified":1690868590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Espargos",
     "wof:parent_id":85670341,
     "wof:placetype":"locality",
